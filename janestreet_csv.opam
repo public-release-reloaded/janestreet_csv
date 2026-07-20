@@ -12,23 +12,23 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "async"
-  "base"
-  "bignum"
-  "core"
-  "core_extended"
-  "core_kernel"
-  "core_unix"
-  "csvfields"
-  "delimited_parsing"
-  "fieldslib"
-  "numeric_string"
-  "ppx_jane"
-  "re2"
-  "textutils"
-  "dune"              {>= "3.17.0"}
+  "async" {>= "v0.18~" & < "v0.19~"}
+  "base" {>= "v0.18~" & < "v0.19~"}
+  "bignum" {>= "v0.18~" & < "v0.19~"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "core_extended" {>= "v0.18~" & < "v0.19~"}
+  "core_kernel" {>= "v0.18~" & < "v0.19~"}
+  "core_unix" {>= "v0.18~" & < "v0.19~"}
+  "csvfields" {>= "v0.18~" & < "v0.19~"}
+  "delimited_parsing" {>= "v0.18~" & < "v0.19~"}
+  "fieldslib" {>= "v0.18~" & < "v0.19~"}
+  "numeric_string" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "re2" {>= "v0.18~" & < "v0.19~"}
+  "textutils" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
   "pcre"
-  "tyxml"             {>= "4.3.0"}
+  "tyxml" {>= "4.3.0"}
 ]
 available: arch != "x86_32"
 synopsis: "Tools for working with CSVs on the command line"
